@@ -2,8 +2,11 @@
 <div align="center">
   
 
-<img src = https://github.com/wendersoon/WindowsServer/assets/104470835/d74f1c32-b545-4bd3-927d-6d8593d771d9) width = 600>
+<img src = https://github.com/wendersoon/WindowsServer/assets/104470835/5d967728-9b2e-49b9-8dd0-a25822da90dd width = 600>
 
+  
+
+  
 </div>
 
 
@@ -28,7 +31,10 @@ Todas as etapas desse projeto estão listados abaixo, você pode também acessá
 * [INSTALAÇÃO DA ISO](https://github.com/wendersoon/WindowsServer/blob/main/SO/windows-server.md)
 * [CUSTOMIZAÇÕES INICIAIS](https://github.com/wendersoon/WindowsServer/blob/main/SO/custom.md)
 * [SOBRE O SERVER MANAGER](https://github.com/wendersoon/WindowsServer/blob/main/SO/servermanager.md)
-* [SERVIDOR WEB: IIS]()
-
+* [SERVIDOR WEB: IIS](https://github.com/wendersoon/WindowsServer/blob/main/services/web.md)
+* [GERENCIADOR DE DOMÍNIO: ACTIVE DIRECTORY](https://github.com/wendersoon/WindowsServer/blob/main/services/active.md)
+* [SERVIDOR DHCP](https://github.com/wendersoon/WindowsServer/blob/main/services/dhcp.md)
+* [SERVIDOR DNS](https://github.com/wendersoon/WindowsServer/blob/main/services/dns.md)
+* [SERVIDOR DE IMPRESSÃO](https://github.com/wendersoon/WindowsServer/blob/main/services/print.md)
 
 
